@@ -1,0 +1,14 @@
+/* Profile image only: keeps the established avatar frame, glow, orbits and float motion. */
+.avatar:before {
+  display: none;
+}
+.avatar img {
+  position: absolute;
+  inset: 0;
+  width: 90%;
+  height: 90%;
+  margin: auto;
+  object-fit: contain;
+  object-position: center;
+  z-index: 1;
+}
